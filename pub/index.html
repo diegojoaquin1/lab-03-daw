@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda Personal</title>
+  <link rel="stylesheet" href="/lab03/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>📅 Agenda Personal</h1>
+    <p>Sistema de administración de eventos</p>
+  </header>
+  <main>
+    <!-- Columna izquierda -->
+    <section id="panel-form">
+      <h2 id="form-titulo">✏️ Nuevo Evento</h2>
+      <div class="campo">
+        <label>Fecha</label>
+        <input type="date" id="inp-fecha">
+      </div>
+      <div class="campo">
+        <label>Hora</label>
+        <input type="time" id="inp-hora">
+      </div>
+      <div class="campo">
+        <label>Descripción (Markdown)</label>
+        <textarea id="inp-desc" rows="5"></textarea>
+      </div>
+      <div class="botones">
+        <button id="btn-guardar" onclick="guardarEvento()">Guardar</button>
+        <button id="btn-cancelar" onclick="cancelarEdicion()" style="display:none">Cancelar</button>
+      </div>
+      <hr>
+      <div>
+        <strong>Vista:</strong>
+        <button onclick="setVista('lista')">Lista</button>
+        <button onclick="setVista('estructura')">Estructura</button>
+      </div>
+    </section>
+
+    <section id="panel-eventos">
+      <h2>📋 Eventos Programados</h2>
+      <div id="lista-eventos"></div>
+      <div id="estadisticas"></div>
+    </section>
+  </main>
+  <script src="/lab03/js/agenda.js"></script>
+</body>
+</html>
